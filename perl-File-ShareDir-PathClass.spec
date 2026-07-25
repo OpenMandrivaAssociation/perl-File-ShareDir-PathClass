@@ -1,14 +1,14 @@
 %define upstream_name    File-ShareDir-PathClass
 %define upstream_version 1.112440
 Name:       perl-%{upstream_name}
-Version:    %perl_convert_version 1.112440
-Release:    3
+Version:    %{upstream_version}
+Release:    4
 
 Summary:    File::ShareDir returning Path::Class objects
 License:    GPL+ or Artistic
 Group:      Development/Perl
-Url:        https://search.cpan.org/dist/%{upstream_name}
-Source0:    http://www.cpan.org/modules/by-module/File/File-ShareDir-PathClass-1.112440.tar.gz
+Url:        https://github.com/jquelin/file-sharedir-pathclass
+Source0:    https://cpan.metacpan.org/authors/id/J/JQ/JQUELIN/File-ShareDir-PathClass-1.112440.tar.gz
 
 BuildRequires: perl(Carp)
 BuildRequires: perl(English)
