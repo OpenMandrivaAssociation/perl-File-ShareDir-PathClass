@@ -1,8 +1,7 @@
 %define upstream_name    File-ShareDir-PathClass
-%define upstream_version 1.112440
 Name:       perl-%{upstream_name}
-Version:    %{upstream_version}
-Release:    4
+Version:    1.112440
+Release:    5
 
 Summary:    File::ShareDir returning Path::Class objects
 License:    GPL+ or Artistic
@@ -36,7 +35,7 @@ functions are supported.
 API.
 
 %prep
-%setup -q -n %{upstream_name}-%{upstream_version}
+%setup -q -n %{upstream_name}-%{version}
 
 %build
 %{__perl} Build.PL installdirs=vendor
