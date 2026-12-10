@@ -14,6 +14,7 @@ BuildRequires: perl(English)
 BuildRequires: perl(File::Find)
 BuildRequires: perl(File::ShareDir)
 BuildRequires: perl(File::Temp)
+BuildRequires: perl-srpm-macros
 BuildRequires: perl(Module::Build)
 BuildRequires: perl(Path::Class)
 BuildRequires: perl(Scalar::Util)
